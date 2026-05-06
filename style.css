@@ -1,0 +1,27 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding:0%;
+}
+header{
+    text-align: center;
+    background-color: rgb(255, 0, 0);
+    margin:top 60px;
+}
+body{
+    background-color: black;
+    color: rgb(225, 0, 255);
+    text-align: center;
+}
+footer{
+    text-align: center;
+    background-color: rgb(255, 0, 0);
+}
+.imagens{
+    display: inline-block;
+    text-align: center;
+    width: 420px;
+}
+.imagens img{
+    width: 400px;
+}
